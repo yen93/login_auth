@@ -1,0 +1,9 @@
+## main task:
+- create a system architecture global skills that will create a sys arch text file for everything we just built.
+- reference for the folder and file naming structure: ref_proj
+- you do not have to copy how ref_proj documents the sys arch. dont copy the structure of the contents of the text file in ref_proj. you can improve it as needed.
+- run the skill once created
+
+**ref_proj**
+- C:\Users\Cloverly\claude_code\upskilling\client_finder\system_architecture
+- 

@@ -1,0 +1,10 @@
+## main task:
+- create a login page where users can login using their google account. that is jwt auth right?
+- deploy thru cloud run
+- see proj_context
+
+
+**proj_context:**
+- i want to set up a new website 
+- for now, we dont need a concept for the website. 
+- we just make 2 pages for now: a login page and the home page where they land after logging in. the 2nd page can be completely blank for now.

@@ -1,0 +1,5 @@
+node_modules/
+.env
+*.log
+# never commit credential downloads
+*client_secret*

@@ -1,0 +1,21 @@
+{
+  "name": "login-auth",
+  "version": "1.0.0",
+  "description": "Login page using Google (OAuth 2.0 / OIDC) + a blank home page, deployable to Cloud Run.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "cookie-session": "^2.1.0",
+    "dotenv": "^16.4.7",
+    "ejs": "^3.1.10",
+    "express": "^4.21.2",
+    "passport": "^0.7.0",
+    "passport-google-oauth20": "^2.0.0"
+  }
+}
